@@ -1,0 +1,18 @@
+.ui-pagination {
+  display: flex;
+  gap: 8px;
+}
+
+.ui-pagination__item {
+  padding: 8px 12px;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius);
+  background: #fff;
+  cursor: pointer;
+}
+
+.ui-pagination__item.active {
+  background: var(--primary);
+  color: #fff;
+  border-color: var(--primary);
+}
